@@ -2,171 +2,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="ZCX - Zenith Computing Excellence. Technology, hardware and innovation.">
-  <title>ZCX | Zenith Computing Excellence</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>ZCX | Zenith Computing Excellence</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    body {
-      background: #080808;
-      color: white;
-      font-family: Arial, sans-serif;
-    }
+html {
+  scroll-behavior: smooth;
+  overflow-y: auto;
+}
 
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 22px 8%;
-      border-bottom: 1px solid #252525;
-    }
+body {
+  min-height: 100%;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
 
-    .logo {
-      color: #ff2020;
-      font-size: 32px;
-      font-weight: 900;
-      letter-spacing: 3px;
-      text-shadow: 0 0 15px #ff2020;
-    }
+header {
+  min-height: 85px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  border-bottom: 1px solid #252525;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 18px;
-      font-size: 14px;
-    }
+.logo {
+  color: #ff2020;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px #ff2020;
+}
 
-    nav a:hover {
-      color: #ff2020;
-    }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+}
 
-    .hero {
-      min-height: 80vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 30px 20px;
-    }
+nav a:hover {
+  color: #ff2020;
+}
 
-    .hero h1 {
-      font-size: clamp(65px, 16vw, 130px);
-      color: #ff2020;
-      text-shadow: 0 0 15px #ff2020,
-                   0 0 45px #a00000;
-      letter-spacing: 8px;
-    }
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
 
-    .hero h2 {
-      font-size: 18px;
-      letter-spacing: 4px;
-      margin-top: 15px;
-    }
+.hero h1 {
+  font-size: clamp(65px, 16vw, 130px);
+  color: #ff2020;
+  text-shadow: 0 0 15px #ff2020, 0 0 45px #a00000;
+  letter-spacing: 8px;
+}
 
-    .hero p {
-      color: #999;
-      margin-top: 20px;
-      font-size: 16px;
-    }
+.hero h2 {
+  font-size: clamp(14px, 3vw, 20px);
+  letter-spacing: 3px;
+  margin-top: 15px;
+}
 
-    .btn {
-      margin-top: 35px;
-      padding: 14px 30px;
-      background: #ff2020;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 4px;
-      box-shadow: 0 0 20px #ff202055;
-    }
+.hero p {
+  color: #999;
+  margin-top: 20px;
+}
 
-    .btn:hover {
-      background: #cc0000;
-    }
+.btn {
+  margin-top: 35px;
+  padding: 14px 30px;
+  background: #ff2020;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  box-shadow: 0 0 20px #ff202055;
+}
 
-    .about {
-      padding: 70px 20px;
-      text-align: center;
-      background: #101010;
-    }
+.about {
+  min-height: 100vh;
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #101010;
+}
 
-    .about h2 {
-      color: #ff2020;
-      margin-bottom: 20px;
-      font-size: 30px;
-    }
+.about h2 {
+  color: #ff2020;
+  margin-bottom: 25px;
+  font-size: 35px;
+}
 
-    .about p {
-      color: #aaa;
-      max-width: 600px;
-      margin: auto;
-      line-height: 1.8;
-    }
+.about p {
+  color: #aaa;
+  max-width: 600px;
+  line-height: 1.8;
+  font-size: 17px;
+}
 
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #666;
-      font-size: 12px;
-    }
+footer {
+  padding: 30px;
+  text-align: center;
+  color: #666;
+}
 
-    @media (max-width: 500px) {
-      header {
-        flex-direction: column;
-        gap: 18px;
-      }
+@media (max-width: 500px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
 
-      nav a {
-        margin: 0 7px;
-      }
-    }
-  </style>
+  nav a {
+    margin: 0 10px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">ZCX.</div>
+<header>
+  <div class="logo">ZCX.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
 
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-    </nav>
-  </header>
+<section class="hero" id="home">
+  <h1>ZCX</h1>
+  <h2>ZENITH COMPUTING EXCELLENCE</h2>
+  <p>Technology. Hardware. Innovation.</p>
+  <a href="#about" class="btn">DISCOVER ZCX</a>
+</section>
 
-  <section class="hero" id="home">
-    <h1>ZCX</h1>
+<section class="about" id="about">
+  <h2>ABOUT ZCX</h2>
+  <p>
+    Welcome to ZCX.<br>
+    Zenith Computing Excellence.<br>
+    A technology brand focused on hardware,
+    software and innovation.
+  </p>
+</section>
 
-    <h2>ZENITH COMPUTING EXCELLENCE</h2>
-
-    <p>Technology. Hardware. Innovation.</p>
-
-    <a href="#about" class="btn">DISCOVER ZCX</a>
-  </section>
-
-  <section class="about" id="about">
-    <h2>ABOUT ZCX</h2>
-
-    <p>
-      Welcome to ZCX.
-      Zenith Computing Excellence.
-      A new technology brand focused on
-      hardware, software and innovation.
-    </p>
-  </section>
-
-  <footer>
-    © 2026 ZCX. All rights reserved.
-  </footer>
+<footer>
+  © 2026 ZCX. All rights reserved.
+</footer>
 
 </body>
 </html>
